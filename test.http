@@ -1,0 +1,29 @@
+@baseUrl = http://localhost:8090
+
+GET {{baseUrl}}/api/books
+
+### Ajout de livre
+POST {{baseUrl}}/api/books
+Content-Type: application/json
+
+{
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "editionYear": "1925"
+}
+
+### Récupération d'un livre par ID
+GET {{baseUrl}}/api/books/53
+
+#### Mise à jour d'un livre
+PUT {{baseUrl}}/api/books/53
+Content-Type: application/json
+
+{
+  "title": "The Great Gatsby",
+  "author": "T. J-B VIGNONFODO",
+  "editionYear": "1925"
+}
+
+### Suppression d'un livre
+DELETE {{baseUrl}}/api/books/2
